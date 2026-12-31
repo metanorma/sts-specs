@@ -28,13 +28,13 @@ jobs:
           submodules: true
 
       - name: Setup Metanorma
-        uses: actions-mn/setup@v3
+        uses: actions-mn/setup@v1
         with:
           installation-method: gem
           github-packages-token: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
 
       - name: Metanorma generate site
-        uses: actions-mn/build-and-publish@v2
+        uses: actions-mn/build-and-publish@v1
         with:
           agree-to-terms: true
           destination: artifact
